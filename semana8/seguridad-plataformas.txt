@@ -1,0 +1,5 @@
+-Usa autenticación fuerte y control de accesos.
+-Cifra todos los datos sensibles.
+-Actualiza software y plugins regularmente.
+-Monitorea actividades sospechosas.
+-Educa a los usuarios en buenas prácticas.

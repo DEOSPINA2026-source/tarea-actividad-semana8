@@ -1,0 +1,3 @@
+- Tener contraseñas de alta seguridad.
+- No compartir las contraseñas, ni datos personales con personas desconocidas.
+-Actualizar constantemente el software, para evitar hackeos y robo de datos.
